@@ -1,3 +1,5 @@
+This project is work in progress!!!
+
 The overall purpose of this instrument is collect data from multiple NMEA enabled transducers, and to display both the collected data, and data calculated based on the collected data. 
 
 Furthermore, the instrument could:
