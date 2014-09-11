@@ -7,3 +7,4 @@ Some of the things I may try:
 * Investigate screen flicker, try to minimize
 * Be able to configure which information to show on screen
 * Decode Garmin NMEA route information for display
+* Decode more NMEA information
