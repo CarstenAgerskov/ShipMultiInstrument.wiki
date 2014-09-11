@@ -4,7 +4,7 @@ Welcome to the ShipMultiInstrument wiki!
 * [[Capabilities and current status]]
 * [[Software overview and design decisions]]
 * [[Wiring of the Ship Multi Instrument]]
-* [[To do]]
+* [[To do, future plans]]
 
 
 
