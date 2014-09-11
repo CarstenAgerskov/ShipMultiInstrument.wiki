@@ -1,6 +1,4 @@
-The drawing below shows the wiring of the Ship Multi-Instrument.
-
-In consist of:
+The Ship Multi-Instrument consist of the following parts:
 * 1 x Arduino Mega 2560
 * 2 x RS232 to TTL breakout boards
 * 1 x JY-MCU HC-06 Bluetooth FOR 5V OPERATION
@@ -16,5 +14,7 @@ More information here http://byron76.blogspot.dk/2011/09/one-board-several-firmw
 In this example a HC-06 with 3.3v signals are used. If you use a board that accepts 5v signals you don’t need the resistors. The SoftwareSerial library used in the example does not support 115200 baud. It is possible change the baud rate from 9600 Baud to 115200 Baud with SoftwareSerial, but to program the board at 115200 Baud, it is necessary to use the (hardware) serial UART interface on the Arduino. Or another method.
 
 I use a LCD display with a I2C interface. The I2C is a serial bus, and besides power, only two wires are needed to drive it. The LCD display above needs a special Arduino LCS software library. It is described here: http://bradsduino.blogspot.dk/2012/10/sainsmart-iici2ctwi-serial-2004-20x4.html
+
+The drawing below shows the wiring of the Ship Multi-Instrument.
 
 ![](https://docs.google.com/drawings/d/1oqTLiHvJVuqN7gWxsY76Wco0-rTb9AFeW2SdtCHCeM4/pub?w=960&h=720)
