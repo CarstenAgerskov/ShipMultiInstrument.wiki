@@ -5,6 +5,7 @@ Welcome to the ShipMultiInstrument wiki!
 * [[Software overview and design decisions]]
 * [[Wiring of the Ship Multi Instrument]]
 * [[To do, future plans]]
+* [[The code|https://github.com/CarstenAgerskov/ShipMultiInstrument]]
 
 
 
