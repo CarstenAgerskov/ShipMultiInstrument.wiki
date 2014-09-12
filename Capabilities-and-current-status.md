@@ -8,3 +8,5 @@ Currently the instrument shows:
 * The UTC time from the GPS +2 hours
 
 All NMEA sentenses are retransmittet via Bluetooth. It is tested that SailTracker for Android can receive the data, please refer to https://play.google.com/store/apps/details?id=iacobus.sailtracker 
+
+![](https://drive.google.com/file/d/0ByxwReB7Fb_nTWE3c0FFbU9pTWM/edit?usp=sharing)
