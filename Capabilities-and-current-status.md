@@ -11,7 +11,7 @@ Currently the instrument shows:
 
 All NMEA sentenses are retransmittet via Bluetooth. It is tested that SailTracker for Android can receive the data, please refer to https://play.google.com/store/apps/details?id=iacobus.sailtracker 
 
-
+Image below will be updated with the above soon :)
 
 
 ![](https://docs.google.com/drawings/d/15brtc3wIE0OUNfOj9K5v4MI_4qUsrMdVuU6kbdY8jAU/pub?w=960&h=720)
